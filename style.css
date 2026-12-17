@@ -1,0 +1,18 @@
+body { 
+    background-color:brown;}
+
+#main-container
+{
+     background-color: brown;
+     width: auto;
+     padding: 20px;
+     border-radius: 15px;
+
+    
+}
+.profile-card{
+    background-color: maroon;
+width: auto;
+padding: 20px;
+border-radius: 15px;
+}
